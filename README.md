@@ -1,32 +1,30 @@
-```md
-<h1 align="center">Hi 👋, I'm Arun G</h1>
+<div align="center">
 
-<h3 align="center">💻 Frontend Developer | 🎨 UI/UX Designer | 🚀 B.Tech IT Student</h3>
+# 👋 Hi, I'm Arun G
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=00C4FF&center=true&vCenter=true&width=600&lines=Frontend+Developer;React+Developer;UI%2FUX+Designer;Passionate+Web+Developer;Always+Learning+New+Technologies" />
-</p>
+### 💻 Frontend Developer | 🎨 UI/UX Designer | 🚀 B.Tech IT Student
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Frontend+Developer;React+Developer;UI%2FUX+Designer;Building+Modern+Web+Applications;Always+Learning+New+Things"/>
+
+</div>
 
 ---
 
 ## 🚀 About Me
 
-🎓 B.Tech Information Technology Student
-
-🌱 Currently learning **React.js, Next.js & Full Stack Development**
-
-💡 Passionate about **Frontend Development** and **UI/UX Design**
-
-🎯 Goal: Become a Professional Full Stack Web Developer
-
-📍 Tamil Nadu, India
+* 🎓 B.Tech Information Technology Student
+* 💻 Passionate about Frontend & Web Development
+* 🎨 UI/UX Designer using Figma
+* 🌱 Currently learning React.js, Next.js and Full Stack Development
+* 🚀 Love building responsive and modern web applications
+* 📍 Tamil Nadu, India
 
 ---
 
 ## 🌐 Connect with Me
 
 <p align="left">
-<a href="https://www.linkedin.com/in/arun-g-803b812a2" target="_blank">
+<a href="https://www.linkedin.com/in/arun-g-803b812a2">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -40,116 +38,112 @@
 
 # 💻 Tech Stack
 
-### 🌐 Frontend
-
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react" />
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,java,php,mysql"/>
+
 </p>
 
-### ⚙️ Programming
+### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,php" />
-</p>
 
-### 🗄 Database
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-### 🛠 Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-<img src="https://img.shields.io/badge/Adobe%20Express-FF0000?style=for-the-badge&logo=adobe&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=Canva&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Adobe%20Express-FF0000?style=for-the-badge&logo=Adobe&logoColor=white"/>
+
 </p>
 
 ---
 
-# 📂 Featured Projects
+# 🚀 Featured Projects
 
-### ✅ Personal Portfolio Website
+### 🌐 Personal Portfolio Website
 
-Modern responsive portfolio showcasing my skills and projects.
-
----
+Modern responsive portfolio showcasing my projects and skills.
 
 ### ✅ To-Do List Web Application
 
-Task management application with modern UI and responsive design.
+A responsive task management application built using modern web technologies.
+
+### 🤖 Fake Product Review Detection System
+
+Detects fake reviews using intelligent data analysis techniques.
+
+### 📅 Ancient Calendar Application
+
+A user-friendly historical calendar application.
 
 ---
 
-### ✅ Fake Product Review Detection System
-
-Machine Learning based project to detect fake product reviews.
-
----
-
-### ✅ Ancient Calendar Application
-
-Historical calendar application with user-friendly interface.
-
----
-
-# 🏆 Internship
-
-💼 **Web Developer Intern**
-
-Nexus Technologies
-
----
-
-# 📈 GitHub Stats
+# 📊 GitHub Statistics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Arun-projects-git&show_icons=true&theme=tokyonight"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Arun-projects-git&theme=tokyonight"/>
 
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arun-projects-git&layout=compact&theme=tokyonight"/>
+
 </p>
 
 ---
 
-# 🏅 Coding Profiles
+## 🏆 GitHub Trophies
 
-🟡 LeetCode
+<p align="center">
 
-🔵 HackerRank
+<img src="https://github-profile-trophy.vercel.app/?username=Arun-projects-git&theme=tokyonight&margin-w=15"/>
 
-🟣 CodeChef
+</p>
 
-🟢 GeeksforGeeks
+---
 
-(Add your profile links)
+## 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arun-projects-git&theme=tokyo-night"/>
+
+</p>
+
+---
+
+## 💼 Internship
+
+**Web Developer Intern**
+
+🏢 Nexus Technologies
+
+---
+
+## 🎯 Career Objective
+
+To secure a challenging software development role where I can apply my Frontend Development and UI/UX skills while continuously learning modern technologies and contributing to innovative projects.
 
 ---
 
 ## 💬 Quote
 
-> "Code. Design. Learn. Repeat."
+> **"Design with creativity. Develop with passion. Learn without limits."**
 
 ---
 
-<p align="center">
+<div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+Views&color=0e75b6&style=flat"/>
+### ⭐ Thanks for visiting my profile! ⭐
 
-</p>
+<img src="https://komarev.com/ghpvc/?username=Arun-projects-git&label=Profile%20Views&color=0e75b6&style=flat"/>
 
----
-
-<h3 align="center">
-⭐ Thanks for visiting my profile ⭐
-</h3>
-```
+</div>
